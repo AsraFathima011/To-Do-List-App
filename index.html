@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Focus</title>
+
+  <!-- Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="progress-bar">
+    <div class="progress-fill" id="progressFill"></div>
+  </div>
+
+  <div class="container">
+    <header>
+      <div class="date-label" id="dateLabel">TODAY</div>
+      <h1>Focus</h1>
+      <p class="subtitle" id="progressText">What matters most right now</p>
+    </header>
+
+    <section class="input-section">
+      <div class="input-wrapper">
+        <input
+          type="text"
+          id="taskInput"
+          placeholder="Add something important..."
+          aria-label="New task"
+          autocomplete="off"
+        />
+        <button id="addBtn">Add</button>
+      </div>
+    </section>
+
+    <section class="task-section">
+      <div class="task-header">
+        <h2>Tasks</h2>
+        <span class="task-count" id="taskCount">0</span>
+      </div>
+      <ul id="taskList"></ul>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
